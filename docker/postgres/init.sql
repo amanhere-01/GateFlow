@@ -1,0 +1,8 @@
+CREATE DATABASE auth_db;
+CREATE DATABASE route_db;
+CREATE DATABASE plan_db;
+CREATE DATABASE key_db;
+CREATE DATABASE billing_db;
+CREATE DATABASE analytics_db;
+CREATE DATABASE alert_db;
+CREATE DATABASE dlq_db;
