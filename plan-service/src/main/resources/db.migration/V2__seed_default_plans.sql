@@ -1,0 +1,49 @@
+INSERT INTO plans (
+    name,
+    display_name,
+    requests_per_minute,
+    requests_per_hour,
+    requests_per_day,
+    requests_per_month,
+    price_per_month,
+    algorithm,
+    overage_price_per_k,
+    is_active
+)
+VALUES
+    (
+        'FREE',
+        'Free Plan',
+        60,
+        1000,
+        10000,
+        100000,
+        0.00,
+        'SLIDING_WINDOW',
+        0.0000,
+        TRUE
+    ),
+    (
+        'PRO',
+        'Pro Plan',
+        500,
+        10000,
+        100000,
+        1000000,
+        49.99,
+        'TOKEN_BUCKET',
+        0.0100,
+        TRUE
+    ),
+    (
+        'ENTERPRISE',
+        'Enterprise Plan',
+        5000,
+        100000,
+        1000000,
+        10000000,
+        499.99,
+        'TOKEN_BUCKET',
+        0.0050,
+        TRUE
+    );

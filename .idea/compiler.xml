@@ -2,17 +2,36 @@
 <project version="4">
   <component name="CompilerConfiguration">
     <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
       <profile name="Maven default annotation processors profile" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="authservice" />
       </profile>
+      <profile name="Annotation profile for route-service" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.46/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="route-service" />
+        <module name="planservice" />
+        <module name="keyservice" />
+      </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="key-service" target="21" />
+    </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="authservice" options="-parameters" />
+      <module name="key-service" options="-parameters" />
+      <module name="keyservice" options="-parameters" />
+      <module name="planservice" options="-parameters" />
+      <module name="route-service" options="-parameters" />
     </option>
   </component>
 </project>
